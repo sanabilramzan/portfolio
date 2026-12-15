@@ -254,6 +254,26 @@
       background: rgba(255, 255, 255, 0.16);
     }
 
+    .btn-dark-teal {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-dark-teal:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-light-outline {
+      background: var(--surface);
+      color: var(--primary-dark);
+      border: 1px solid #99f6e4;
+    }
+
+    .btn-light-outline:hover {
+      background: #f0fdfa;
+    }
+
     .hero-card {
       background: rgba(255, 255, 255, 0.07);
       border: 1px solid rgba(255, 255, 255, 0.15);
@@ -600,6 +620,44 @@
       font-weight: 500;
     }
 
+    /* Important Portfolio Note Banner */
+    .projects-note {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 100%);
+      border: 1px solid #99f6e4;
+      border-left: 5px solid var(--primary);
+      border-radius: 14px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .projects-note-content h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .projects-note-content p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      max-width: 720px;
+    }
+
+    .projects-note-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
     /* Credentials & Contact */
     .two-col {
       display: grid;
@@ -712,6 +770,11 @@
 
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
+      }
+
+      .projects-note {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
 
@@ -871,29 +934,45 @@
       <div class="section-head">
         <div class="section-kicker">// Technical Expertise</div>
         <h2 class="section-title">Consulting Technology Stack</h2>
-        <p class="section-sub">Battle-tested frameworks, enterprise databases, messaging gateways, and industrial hardware protocols used in production.</p>
+        <p class="section-sub">Battle-tested languages, frameworks, enterprise databases, broadcast/messaging protocols, and industrial hardware systems.</p>
       </div>
 
       <div class="stack-grid">
         <div class="stack-card">
-          <h3>⚙️ Enterprise Backend &amp; APIs</h3>
+          <h3>⚙️ Languages, Enterprise Backend &amp; APIs</h3>
           <div class="pill-wrap">
+            <span class="pill">C#</span>
+            <span class="pill">VB.NET</span>
+            <span class="pill">VB 6</span>
+            <span class="pill">Java</span>
+            <span class="pill">Python 3.11</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">TypeScript</span>
             <span class="pill">.NET 8</span>
             <span class="pill">ASP.NET Core</span>
             <span class="pill">Blazor (Server, WASM &amp; Fluent UI)</span>
             <span class="pill">ASP.NET MVC</span>
             <span class="pill">RESTful Web API</span>
-            <span class="pill">Node.js &amp; Express.js</span>
+            <span class="pill">WCF</span>
+            <span class="pill">ADO.NET</span>
             <span class="pill">Entity Framework / EF Core</span>
-            <span class="pill">C# &amp; VB.NET</span>
-            <span class="pill">WPF &amp; WinForms</span>
+            <span class="pill">K2.Net Workflow Studio</span>
+            <span class="pill">WPF (XAML) &amp; WinForms</span>
+            <span class="pill">Infragistics</span>
+            <span class="pill">Node.js &amp; Express.js</span>
           </div>
         </div>
 
         <div class="stack-card">
-          <h3>📱 Mobile &amp; Cross-Platform</h3>
+          <h3>📱 Mobile &amp; Modern Frontend</h3>
           <div class="pill-wrap">
             <span class="pill">Flutter (Dart) iOS &amp; Android</span>
+            <span class="pill">React.js</span>
+            <span class="pill">Tailwind CSS</span>
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">Bootstrap</span>
+            <span class="pill">jQuery</span>
             <span class="pill">Mobile REST APIs</span>
             <span class="pill">Offline-First Sync</span>
             <span class="pill">Biometric Auth</span>
@@ -906,22 +985,27 @@
           <h3>🗄️ Databases &amp; Data Engineering</h3>
           <div class="pill-wrap">
             <span class="pill">MS SQL Server (2005–2022)</span>
-            <span class="pill">Advanced T-SQL &amp; Tuning</span>
+            <span class="pill">Advanced T-SQL &amp; Performance Tuning</span>
+            <span class="pill">Stored Procedures, Jobs, Triggers &amp; Partitioning</span>
             <span class="pill">Distributed Multi-Facility Sync</span>
-            <span class="pill">Stored Procedures</span>
-            <span class="pill">Oracle 9i</span>
+            <span class="pill">Oracle 9i / 11g</span>
             <span class="pill">MySQL</span>
+            <span class="pill">MongoDB</span>
           </div>
         </div>
 
         <div class="stack-card">
-          <h3>🔌 Networking, Messaging &amp; Hardware IoT</h3>
+          <h3>🔌 Broadcast, Networking, Messaging &amp; Hardware IoT</h3>
           <div class="pill-wrap">
+            <span class="pill">MOS Protocol (Media Object Server)</span>
+            <span class="pill">Vizrt Graphics Interop (VizConnect)</span>
+            <span class="pill">Astra XML Playout Standards</span>
+            <span class="pill">Teleprompter Rundown Sync</span>
+            <span class="pill">Video Switcher APIs</span>
             <span class="pill">FreeRADIUS AAA Protocol</span>
             <span class="pill">WhatsApp Automation API (Baileys)</span>
             <span class="pill">SMS Fallback Gateways</span>
-            <span class="pill">ESC/POS Thermal Barcode Printers</span>
-            <span class="pill">QR Code Label Printers</span>
+            <span class="pill">ESC/POS Thermal &amp; QR Printers</span>
             <span class="pill">Conveyor Photoelectric Sensors</span>
             <span class="pill">Socket / TCP Interop</span>
           </div>
@@ -940,14 +1024,19 @@
         </div>
 
         <div class="stack-card">
-          <h3>📄 Reporting, DevOps &amp; Tooling</h3>
+          <h3>📄 Reporting, BI, DevOps &amp; Tooling</h3>
           <div class="pill-wrap">
             <span class="pill">SSRS Embedded Reports</span>
-            <span class="pill">Crystal Reports</span>
+            <span class="pill">Crystal Reports (9/10/Enterprise)</span>
+            <span class="pill">Embedded RDLC</span>
+            <span class="pill">Dundas Charts</span>
+            <span class="pill">Financial Ledgers</span>
             <span class="pill">QRCoder &amp; IronPdf</span>
             <span class="pill">Nginx, PM2 &amp; Linux VPS</span>
-            <span class="pill">Visual Studio 2022 &amp; VS Code</span>
-            <span class="pill">IIS Server &amp; Git/GitHub</span>
+            <span class="pill">Windows Server (2008–2022)</span>
+            <span class="pill">Visual Studio (2003–2022) &amp; VS Code</span>
+            <span class="pill">Android Studio &amp; Postman</span>
+            <span class="pill">IIS Express / Production &amp; Git</span>
             <span class="pill">dbForge &amp; Redgate SQL Toolbelt</span>
           </div>
         </div>
@@ -1159,7 +1248,7 @@
           </div>
         </article>
 
-        <!-- Project 8 (NEW: WhatsApp API Product) -->
+        <!-- Project 8 -->
         <article class="project-card" data-tags="api">
           <div>
             <div class="project-top">
@@ -1186,6 +1275,21 @@
         </article>
 
       </div>
+
+      <!-- Important Note Banner -->
+      <div class="projects-note">
+        <div class="projects-note-content">
+          <h4>📌 Additional Enterprise Systems &amp; Custom Solutions Available</h4>
+          <p>
+            The platforms showcased above represent a selection of my delivered work. Additional proprietary applications, industry-specific ERP modules, and custom integrations are available—if you require a tailored software product or wish to discuss a specific business requirement, please reach out or send an email inquiry.
+          </p>
+        </div>
+        <div class="projects-note-actions">
+          <a href="mailto:sanabilramzan@gmail.com?subject=Product%20%2F%20Custom%20Solution%20Inquiry" class="btn btn-dark-teal">Send Email Inquiry</a>
+          <a href="#contact" class="btn btn-light-outline">Contact Details</a>
+        </div>
+      </div>
+
     </div>
   </section>
 
